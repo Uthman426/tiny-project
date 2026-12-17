@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+# live flag state: never commit it, or a deploy could overwrite it
+flags.json
+flags.json.tmp
